@@ -1,0 +1,11 @@
+{
+  "name": "daylight",
+  "display": { "family": "Gabarito", "weight": 800, "file": "fonts/Gabarito.ttf", "tracking": -0.02, "leading": 0.98 },
+  "text": { "family": "Gabarito", "weight": 500, "file": "fonts/Gabarito.ttf", "tracking": 0, "leading": 1.22 },
+  "fields": {
+    "base": { "bg": "#DCEBDF", "ink": "#12302B", "line": "#E04420", "soft": "#BCD6C4", "card": "#FFFFFF" },
+    "deep": { "bg": "#12302B", "ink": "#F3F8F0", "line": "#F8BD3A", "soft": "#2A564E", "card": "#1D443E" },
+    "pop": { "bg": "#F8BD3A", "ink": "#12302B", "line": "#B92F10", "soft": "#FFDB85", "card": "#FFF6DD" },
+    "hot": { "bg": "#CF3A17", "ink": "#FFFFFF", "line": "#F8BD3A", "soft": "#E2694A", "card": "#B02E10" }
+  }
+}

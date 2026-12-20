@@ -1,0 +1,33 @@
+# Private working files: contain local paths, never publish
+plan.md
+STATUS.md
+lab/
+.claude/
+
+# Secrets
+.env
+.env.*
+
+# Tools and their paths on this computer (made by setup.mjs)
+.tools/
+.venv/
+local.json
+
+# Generated
+node_modules/
+__pycache__/
+*.log
+examples/*/assets/fonts/
+examples/*/assets/voice.wav
+examples/*/compositions/
+examples/*/voice/
+examples/*/stills/
+examples/*/frames/
+examples/*/renders/
+examples/*/.hyperframes/
+examples/*/index.html
+examples/*/build.json
+examples/*/check.json
+examples/*/hyperframes.json
+examples/*/package.json
+examples/*/meta.json

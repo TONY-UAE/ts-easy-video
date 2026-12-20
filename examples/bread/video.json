@@ -1,0 +1,17 @@
+{
+  "title": "Keep bread out of the fridge",
+  "shape": "9:16",
+  "language": "en",
+  "captions": true,
+  "theme": "daylight",
+  "voice": { "source": "kokoro", "name": "bf_emma", "speed": 0.72 },
+  "say": { "loafkeeper.example": "loaf keeper dot example" },
+  "scenes": [
+    { "id": "hook", "type": "hook", "look": "b", "say": "Your fridge is ruining your bread.", "text": "Your fridge is *ruining* your bread", "sub": "Same loaf, wrong shelf" },
+    { "id": "cold", "type": "picture", "look": "b", "say": "Bread goes stale as its starch hardens, and cold speeds that up.", "title": "Cold speeds it up", "text": "Starch hardens faster in the fridge", "picture": "assets/fridge.svg" },
+    { "id": "switch", "type": "compare", "look": "b", "say": "So don't put the whole loaf in the fridge. Keep half out, and freeze the other half.", "before": { "label": "Old habit", "text": "Whole loaf in the fridge" }, "after": { "label": "New habit", "text": "Half out, half frozen", "picture": "assets/loaf.svg" } },
+    { "id": "how", "type": "steps", "look": "b", "say": "It's easy. Slice it. Bag it flat. Freeze it. Then toast it from frozen.", "title": "Keep half for later", "steps": ["Slice it", "Bag it flat", "Freeze it", "Toast from frozen"] },
+    { "id": "point", "type": "quote", "look": "b", "say": "Freeze it fresh, or eat it soon.", "text": "Freeze it fresh, or eat it *soon*" },
+    { "id": "ask", "type": "cta", "look": "b", "say": "Save this for your next loaf. Keep half out, freeze the rest, and toast it from frozen. There's more at loafkeeper.example.", "text": "Save this for your next loaf", "address": "loafkeeper.example", "recap": ["Keep half out", "Freeze the rest", "Toast it from frozen"] }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "evening",
+  "display": { "family": "Bitter", "weight": 800, "file": "fonts/Bitter.ttf", "tracking": -0.015, "wordSpace": 0.07, "leading": 1.04 },
+  "text": { "family": "Figtree", "weight": 600, "file": "fonts/Figtree.ttf", "tracking": 0, "leading": 1.25 },
+  "fields": {
+    "base": { "bg": "#2A1438", "ink": "#FFF0E0", "line": "#FFB020", "soft": "#4C2D61", "card": "#3B1F4D" },
+    "deep": { "bg": "#FFE9D2", "ink": "#2A1438", "line": "#CC2B63", "soft": "#F1CBA7", "card": "#FFF8F0" },
+    "pop": { "bg": "#58C4B6", "ink": "#1F0E2B", "line": "#8A1746", "soft": "#8CDACF", "card": "#E3F7F3" },
+    "hot": { "bg": "#CC2B63", "ink": "#FFFFFF", "line": "#FFC24D", "soft": "#E0648F", "card": "#A81F4E" }
+  }
+}
